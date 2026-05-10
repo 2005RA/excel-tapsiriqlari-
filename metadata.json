@@ -1,0 +1,6 @@
+{
+  "name": "Excel Öyrən: İnteraktiv Formula Simulatoru",
+  "description": "Azərbaycan dilində Microsoft Excel düsturlarını (SUM, AVERAGE, MIN, MAX, COUNT) öyrənmək üçün interaktiv, vizual cədvəl simulyatoru və addım-addım yazılı təlimatlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["interactive_grids", "charts", "formula_engine"]
+}
